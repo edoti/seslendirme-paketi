@@ -1,0 +1,6 @@
+{
+  "name": "seslendir",
+  "version": "0.1.0",
+  "description": "Türkçe metinleri kendi klonlanmış sesinizle seslendirir ve sonucu metinle karşılaştırır.",
+  "author": { "name": "edoti" }
+}

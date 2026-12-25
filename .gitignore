@@ -1,0 +1,10 @@
+# Ses kayıtları ve metinler depoya girmesin
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.docx
+*.pdf
+plan.json
+.parcalar/
+__pycache__/
