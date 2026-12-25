@@ -1,5 +1,5 @@
 {
-  "name": "seslendir-paketi",
+  "name": "seslendirme-paketi",
   "owner": { "name": "edoti" },
   "plugins": [
     { "name": "seslendir", "source": "./", "description": "Türkçe metinleri kendi klonlanmış sesinizle seslendirir." }

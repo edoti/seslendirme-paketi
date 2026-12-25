@@ -18,11 +18,11 @@ Ses üretimi kendi bilgisayarınızda yapılır, ses kaydınız internete gönde
 Bir terminalde (PowerShell) şu iki komutu çalıştırın:
 
 ```powershell
-claude plugin marketplace add edoti/seslendir-paketi
+claude plugin marketplace add edoti/seslendirme-paketi
 ```
 
 ```powershell
-claude plugin install seslendir@seslendir-paketi
+claude plugin install seslendir@seslendirme-paketi
 ```
 
 Sonra Claude Code'da yeni bir oturum açıp şunu yazın:
